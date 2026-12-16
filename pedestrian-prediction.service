@@ -1,0 +1,17 @@
+[Unit]
+Description=Pedestrian Crossing Intention Prediction ADAS Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/pedestrian-prediction
+ExecStart=/opt/pedestrian-prediction/.venv/bin/python -u dashboard.py --port 8000 --host 0.0.0.0
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=PORT=8000
+Environment=HOST=0.0.0.0
+
+[Install]
+WantedBy=multi-user.target

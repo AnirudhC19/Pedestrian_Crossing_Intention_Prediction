@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>1</id>
+      <name>video_0001</name>
+      <size>60</size>
+      <mode>interpolation</mode>
+      <start_frame>0</start_frame>
+      <stop_frame>59</stop_frame>
+      <frame_filter></frame_filter>
+      <original_size>
+        <width>1920</width>
+        <height>1080</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="pedestrian">
+    <box frame="0" xtl="500.0" ytl="480.0" xbr="590.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="1" xtl="509.0" ytl="480.0" xbr="599.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="2" xtl="518.0" ytl="480.0" xbr="608.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="3" xtl="527.0" ytl="480.0" xbr="617.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="4" xtl="536.0" ytl="480.0" xbr="626.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="5" xtl="545.0" ytl="480.0" xbr="635.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="6" xtl="554.0" ytl="480.0" xbr="644.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="7" xtl="563.0" ytl="480.0" xbr="653.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="8" xtl="572.0" ytl="480.0" xbr="662.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="9" xtl="581.0" ytl="480.0" xbr="671.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">not-looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="10" xtl="590.0" ytl="480.0" xbr="680.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="11" xtl="599.0" ytl="480.0" xbr="689.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="12" xtl="608.0" ytl="480.0" xbr="698.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="13" xtl="617.0" ytl="480.0" xbr="707.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="14" xtl="626.0" ytl="480.0" xbr="716.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">not-crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">standing</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="15" xtl="635.0" ytl="480.0" xbr="725.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="16" xtl="644.0" ytl="480.0" xbr="734.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="17" xtl="653.0" ytl="480.0" xbr="743.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="18" xtl="662.0" ytl="480.0" xbr="752.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="19" xtl="671.0" ytl="480.0" xbr="761.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="20" xtl="680.0" ytl="480.0" xbr="770.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="21" xtl="689.0" ytl="480.0" xbr="779.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="22" xtl="698.0" ytl="480.0" xbr="788.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="23" xtl="707.0" ytl="480.0" xbr="797.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="24" xtl="716.0" ytl="480.0" xbr="806.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="25" xtl="725.0" ytl="480.0" xbr="815.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="26" xtl="734.0" ytl="480.0" xbr="824.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="27" xtl="743.0" ytl="480.0" xbr="833.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="28" xtl="752.0" ytl="480.0" xbr="842.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="29" xtl="761.0" ytl="480.0" xbr="851.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="30" xtl="770.0" ytl="480.0" xbr="860.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="31" xtl="779.0" ytl="480.0" xbr="869.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="32" xtl="788.0" ytl="480.0" xbr="878.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="33" xtl="797.0" ytl="480.0" xbr="887.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="34" xtl="806.0" ytl="480.0" xbr="896.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="35" xtl="815.0" ytl="480.0" xbr="905.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="36" xtl="824.0" ytl="480.0" xbr="914.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="37" xtl="833.0" ytl="480.0" xbr="923.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="38" xtl="842.0" ytl="480.0" xbr="932.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="39" xtl="851.0" ytl="480.0" xbr="941.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="40" xtl="860.0" ytl="480.0" xbr="950.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="41" xtl="869.0" ytl="480.0" xbr="959.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="42" xtl="878.0" ytl="480.0" xbr="968.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="43" xtl="887.0" ytl="480.0" xbr="977.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="44" xtl="896.0" ytl="480.0" xbr="986.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="45" xtl="905.0" ytl="480.0" xbr="995.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="46" xtl="914.0" ytl="480.0" xbr="1004.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="47" xtl="923.0" ytl="480.0" xbr="1013.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="48" xtl="932.0" ytl="480.0" xbr="1022.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="49" xtl="941.0" ytl="480.0" xbr="1031.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="50" xtl="950.0" ytl="480.0" xbr="1040.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="51" xtl="959.0" ytl="480.0" xbr="1049.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="52" xtl="968.0" ytl="480.0" xbr="1058.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="53" xtl="977.0" ytl="480.0" xbr="1067.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="54" xtl="986.0" ytl="480.0" xbr="1076.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="55" xtl="995.0" ytl="480.0" xbr="1085.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="56" xtl="1004.0" ytl="480.0" xbr="1094.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="57" xtl="1013.0" ytl="480.0" xbr="1103.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="58" xtl="1022.0" ytl="480.0" xbr="1112.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+    <box frame="59" xtl="1031.0" ytl="480.0" xbr="1121.0" ybr="720.0" outside="0" occluded="0">
+      <attribute name="id">0_1_1</attribute>
+      <attribute name="old_id">pedestrian_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="cross">crossing</attribute>
+      <attribute name="reaction">clear_path</attribute>
+      <attribute name="hand_gesture">__undefined__</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="nod">__undefined__</attribute>
+    </box>
+  </track>
+</annotations>

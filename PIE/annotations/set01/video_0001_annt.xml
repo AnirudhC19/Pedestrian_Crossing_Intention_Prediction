@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>1</id>
+      <name>set01/video_0001</name>
+      <size>60</size>
+      <original_size>
+        <width>1920</width>
+        <height>1080</height>
+      </original_size>
+    </task>
+  </meta>
+  <track id="0" label="pedestrian">
+    <box frame="0" xtl="480.0" ytl="500.0" xbr="575.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="1" xtl="488.5" ytl="500.0" xbr="583.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="2" xtl="497.0" ytl="500.0" xbr="592.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="3" xtl="505.5" ytl="500.0" xbr="600.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="4" xtl="514.0" ytl="500.0" xbr="609.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="5" xtl="522.5" ytl="500.0" xbr="617.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="6" xtl="531.0" ytl="500.0" xbr="626.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="7" xtl="539.5" ytl="500.0" xbr="634.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="8" xtl="548.0" ytl="500.0" xbr="643.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="9" xtl="556.5" ytl="500.0" xbr="651.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="10" xtl="565.0" ytl="500.0" xbr="660.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="11" xtl="573.5" ytl="500.0" xbr="668.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="12" xtl="582.0" ytl="500.0" xbr="677.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="13" xtl="590.5" ytl="500.0" xbr="685.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="14" xtl="599.0" ytl="500.0" xbr="694.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="15" xtl="607.5" ytl="500.0" xbr="702.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="16" xtl="616.0" ytl="500.0" xbr="711.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="17" xtl="624.5" ytl="500.0" xbr="719.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="18" xtl="633.0" ytl="500.0" xbr="728.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="19" xtl="641.5" ytl="500.0" xbr="736.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="20" xtl="650.0" ytl="500.0" xbr="745.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="21" xtl="658.5" ytl="500.0" xbr="753.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="22" xtl="667.0" ytl="500.0" xbr="762.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="23" xtl="675.5" ytl="500.0" xbr="770.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="24" xtl="684.0" ytl="500.0" xbr="779.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="25" xtl="692.5" ytl="500.0" xbr="787.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="26" xtl="701.0" ytl="500.0" xbr="796.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="27" xtl="709.5" ytl="500.0" xbr="804.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="28" xtl="718.0" ytl="500.0" xbr="813.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="29" xtl="726.5" ytl="500.0" xbr="821.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="30" xtl="735.0" ytl="500.0" xbr="830.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="31" xtl="743.5" ytl="500.0" xbr="838.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="32" xtl="752.0" ytl="500.0" xbr="847.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="33" xtl="760.5" ytl="500.0" xbr="855.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="34" xtl="769.0" ytl="500.0" xbr="864.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="35" xtl="777.5" ytl="500.0" xbr="872.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="36" xtl="786.0" ytl="500.0" xbr="881.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="37" xtl="794.5" ytl="500.0" xbr="889.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="38" xtl="803.0" ytl="500.0" xbr="898.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="39" xtl="811.5" ytl="500.0" xbr="906.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="40" xtl="820.0" ytl="500.0" xbr="915.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="41" xtl="828.5" ytl="500.0" xbr="923.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="42" xtl="837.0" ytl="500.0" xbr="932.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="43" xtl="845.5" ytl="500.0" xbr="940.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="44" xtl="854.0" ytl="500.0" xbr="949.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="45" xtl="862.5" ytl="500.0" xbr="957.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="46" xtl="871.0" ytl="500.0" xbr="966.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="47" xtl="879.5" ytl="500.0" xbr="974.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="48" xtl="888.0" ytl="500.0" xbr="983.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="49" xtl="896.5" ytl="500.0" xbr="991.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="50" xtl="905.0" ytl="500.0" xbr="1000.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="51" xtl="913.5" ytl="500.0" xbr="1008.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="52" xtl="922.0" ytl="500.0" xbr="1017.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="53" xtl="930.5" ytl="500.0" xbr="1025.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="54" xtl="939.0" ytl="500.0" xbr="1034.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="55" xtl="947.5" ytl="500.0" xbr="1042.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="56" xtl="956.0" ytl="500.0" xbr="1051.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="57" xtl="964.5" ytl="500.0" xbr="1059.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="58" xtl="973.0" ytl="500.0" xbr="1068.0" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+    <box frame="59" xtl="981.5" ytl="500.0" xbr="1076.5" ybr="745.0" outside="0" occluded="0">
+      <attribute name="id">set01_1_1</attribute>
+      <attribute name="occlusion">none</attribute>
+      <attribute name="action">walking</attribute>
+      <attribute name="look">looking</attribute>
+      <attribute name="gesture">__undefined__</attribute>
+      <attribute name="cross">crossing</attribute>
+    </box>
+  </track>
+</annotations>

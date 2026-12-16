@@ -1,0 +1,362 @@
+[
+  {
+    "token": "sd_cam_front_000",
+    "sample_token": "sample_000",
+    "ego_pose_token": "ego_000",
+    "filename": "samples/CAM_FRONT/sample_0000.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402927000000
+  },
+  {
+    "token": "sd_cam_front_001",
+    "sample_token": "sample_001",
+    "ego_pose_token": "ego_001",
+    "filename": "samples/CAM_FRONT/sample_0001.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402927500000
+  },
+  {
+    "token": "sd_cam_front_002",
+    "sample_token": "sample_002",
+    "ego_pose_token": "ego_002",
+    "filename": "samples/CAM_FRONT/sample_0002.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402928000000
+  },
+  {
+    "token": "sd_cam_front_003",
+    "sample_token": "sample_003",
+    "ego_pose_token": "ego_003",
+    "filename": "samples/CAM_FRONT/sample_0003.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402928500000
+  },
+  {
+    "token": "sd_cam_front_004",
+    "sample_token": "sample_004",
+    "ego_pose_token": "ego_004",
+    "filename": "samples/CAM_FRONT/sample_0004.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402929000000
+  },
+  {
+    "token": "sd_cam_front_005",
+    "sample_token": "sample_005",
+    "ego_pose_token": "ego_005",
+    "filename": "samples/CAM_FRONT/sample_0005.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402929500000
+  },
+  {
+    "token": "sd_cam_front_006",
+    "sample_token": "sample_006",
+    "ego_pose_token": "ego_006",
+    "filename": "samples/CAM_FRONT/sample_0006.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402930000000
+  },
+  {
+    "token": "sd_cam_front_007",
+    "sample_token": "sample_007",
+    "ego_pose_token": "ego_007",
+    "filename": "samples/CAM_FRONT/sample_0007.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402930500000
+  },
+  {
+    "token": "sd_cam_front_008",
+    "sample_token": "sample_008",
+    "ego_pose_token": "ego_008",
+    "filename": "samples/CAM_FRONT/sample_0008.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402931000000
+  },
+  {
+    "token": "sd_cam_front_009",
+    "sample_token": "sample_009",
+    "ego_pose_token": "ego_009",
+    "filename": "samples/CAM_FRONT/sample_0009.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402931500000
+  },
+  {
+    "token": "sd_cam_front_010",
+    "sample_token": "sample_010",
+    "ego_pose_token": "ego_010",
+    "filename": "samples/CAM_FRONT/sample_0010.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402932000000
+  },
+  {
+    "token": "sd_cam_front_011",
+    "sample_token": "sample_011",
+    "ego_pose_token": "ego_011",
+    "filename": "samples/CAM_FRONT/sample_0011.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402932500000
+  },
+  {
+    "token": "sd_cam_front_012",
+    "sample_token": "sample_012",
+    "ego_pose_token": "ego_012",
+    "filename": "samples/CAM_FRONT/sample_0012.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402933000000
+  },
+  {
+    "token": "sd_cam_front_013",
+    "sample_token": "sample_013",
+    "ego_pose_token": "ego_013",
+    "filename": "samples/CAM_FRONT/sample_0013.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402933500000
+  },
+  {
+    "token": "sd_cam_front_014",
+    "sample_token": "sample_014",
+    "ego_pose_token": "ego_014",
+    "filename": "samples/CAM_FRONT/sample_0014.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402934000000
+  },
+  {
+    "token": "sd_cam_front_015",
+    "sample_token": "sample_015",
+    "ego_pose_token": "ego_015",
+    "filename": "samples/CAM_FRONT/sample_0015.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402934500000
+  },
+  {
+    "token": "sd_cam_front_016",
+    "sample_token": "sample_016",
+    "ego_pose_token": "ego_016",
+    "filename": "samples/CAM_FRONT/sample_0016.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402935000000
+  },
+  {
+    "token": "sd_cam_front_017",
+    "sample_token": "sample_017",
+    "ego_pose_token": "ego_017",
+    "filename": "samples/CAM_FRONT/sample_0017.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402935500000
+  },
+  {
+    "token": "sd_cam_front_018",
+    "sample_token": "sample_018",
+    "ego_pose_token": "ego_018",
+    "filename": "samples/CAM_FRONT/sample_0018.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402936000000
+  },
+  {
+    "token": "sd_cam_front_019",
+    "sample_token": "sample_019",
+    "ego_pose_token": "ego_019",
+    "filename": "samples/CAM_FRONT/sample_0019.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402936500000
+  },
+  {
+    "token": "sd_cam_front_020",
+    "sample_token": "sample_020",
+    "ego_pose_token": "ego_020",
+    "filename": "samples/CAM_FRONT/sample_0020.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402937000000
+  },
+  {
+    "token": "sd_cam_front_021",
+    "sample_token": "sample_021",
+    "ego_pose_token": "ego_021",
+    "filename": "samples/CAM_FRONT/sample_0021.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402937500000
+  },
+  {
+    "token": "sd_cam_front_022",
+    "sample_token": "sample_022",
+    "ego_pose_token": "ego_022",
+    "filename": "samples/CAM_FRONT/sample_0022.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402938000000
+  },
+  {
+    "token": "sd_cam_front_023",
+    "sample_token": "sample_023",
+    "ego_pose_token": "ego_023",
+    "filename": "samples/CAM_FRONT/sample_0023.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402938500000
+  },
+  {
+    "token": "sd_cam_front_024",
+    "sample_token": "sample_024",
+    "ego_pose_token": "ego_024",
+    "filename": "samples/CAM_FRONT/sample_0024.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402939000000
+  },
+  {
+    "token": "sd_cam_front_025",
+    "sample_token": "sample_025",
+    "ego_pose_token": "ego_025",
+    "filename": "samples/CAM_FRONT/sample_0025.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402939500000
+  },
+  {
+    "token": "sd_cam_front_026",
+    "sample_token": "sample_026",
+    "ego_pose_token": "ego_026",
+    "filename": "samples/CAM_FRONT/sample_0026.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402940000000
+  },
+  {
+    "token": "sd_cam_front_027",
+    "sample_token": "sample_027",
+    "ego_pose_token": "ego_027",
+    "filename": "samples/CAM_FRONT/sample_0027.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402940500000
+  },
+  {
+    "token": "sd_cam_front_028",
+    "sample_token": "sample_028",
+    "ego_pose_token": "ego_028",
+    "filename": "samples/CAM_FRONT/sample_0028.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402941000000
+  },
+  {
+    "token": "sd_cam_front_029",
+    "sample_token": "sample_029",
+    "ego_pose_token": "ego_029",
+    "filename": "samples/CAM_FRONT/sample_0029.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402941500000
+  },
+  {
+    "token": "sd_cam_front_030",
+    "sample_token": "sample_030",
+    "ego_pose_token": "ego_030",
+    "filename": "samples/CAM_FRONT/sample_0030.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402942000000
+  },
+  {
+    "token": "sd_cam_front_031",
+    "sample_token": "sample_031",
+    "ego_pose_token": "ego_031",
+    "filename": "samples/CAM_FRONT/sample_0031.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402942500000
+  },
+  {
+    "token": "sd_cam_front_032",
+    "sample_token": "sample_032",
+    "ego_pose_token": "ego_032",
+    "filename": "samples/CAM_FRONT/sample_0032.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402943000000
+  },
+  {
+    "token": "sd_cam_front_033",
+    "sample_token": "sample_033",
+    "ego_pose_token": "ego_033",
+    "filename": "samples/CAM_FRONT/sample_0033.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402943500000
+  },
+  {
+    "token": "sd_cam_front_034",
+    "sample_token": "sample_034",
+    "ego_pose_token": "ego_034",
+    "filename": "samples/CAM_FRONT/sample_0034.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402944000000
+  },
+  {
+    "token": "sd_cam_front_035",
+    "sample_token": "sample_035",
+    "ego_pose_token": "ego_035",
+    "filename": "samples/CAM_FRONT/sample_0035.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402944500000
+  },
+  {
+    "token": "sd_cam_front_036",
+    "sample_token": "sample_036",
+    "ego_pose_token": "ego_036",
+    "filename": "samples/CAM_FRONT/sample_0036.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402945000000
+  },
+  {
+    "token": "sd_cam_front_037",
+    "sample_token": "sample_037",
+    "ego_pose_token": "ego_037",
+    "filename": "samples/CAM_FRONT/sample_0037.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402945500000
+  },
+  {
+    "token": "sd_cam_front_038",
+    "sample_token": "sample_038",
+    "ego_pose_token": "ego_038",
+    "filename": "samples/CAM_FRONT/sample_0038.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402946000000
+  },
+  {
+    "token": "sd_cam_front_039",
+    "sample_token": "sample_039",
+    "ego_pose_token": "ego_039",
+    "filename": "samples/CAM_FRONT/sample_0039.png",
+    "sensor_type": "CAM_FRONT",
+    "is_key_frame": true,
+    "timestamp": 1532402946500000
+  }
+]

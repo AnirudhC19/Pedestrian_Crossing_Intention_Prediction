@@ -1,0 +1,3 @@
+<attributes>
+  <pedestrian id="set06_1_1" age="adult" gender="male" crossing="not-crossing" designated="D" intersection="midblock" motion_direction="LAT" traffic_direction="TW" signalized="n/a" num_lanes="2" crossing_point="25" critical_point="35" exp_start_point="10" group_size="1" intention_prob="0.08"/>
+</attributes>

@@ -1,0 +1,282 @@
+[
+  {
+    "token": "sample_000",
+    "timestamp": 1532402927000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "",
+    "next": "sample_001"
+  },
+  {
+    "token": "sample_001",
+    "timestamp": 1532402927500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_000",
+    "next": "sample_002"
+  },
+  {
+    "token": "sample_002",
+    "timestamp": 1532402928000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_001",
+    "next": "sample_003"
+  },
+  {
+    "token": "sample_003",
+    "timestamp": 1532402928500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_002",
+    "next": "sample_004"
+  },
+  {
+    "token": "sample_004",
+    "timestamp": 1532402929000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_003",
+    "next": "sample_005"
+  },
+  {
+    "token": "sample_005",
+    "timestamp": 1532402929500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_004",
+    "next": "sample_006"
+  },
+  {
+    "token": "sample_006",
+    "timestamp": 1532402930000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_005",
+    "next": "sample_007"
+  },
+  {
+    "token": "sample_007",
+    "timestamp": 1532402930500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_006",
+    "next": "sample_008"
+  },
+  {
+    "token": "sample_008",
+    "timestamp": 1532402931000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_007",
+    "next": "sample_009"
+  },
+  {
+    "token": "sample_009",
+    "timestamp": 1532402931500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_008",
+    "next": "sample_010"
+  },
+  {
+    "token": "sample_010",
+    "timestamp": 1532402932000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_009",
+    "next": "sample_011"
+  },
+  {
+    "token": "sample_011",
+    "timestamp": 1532402932500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_010",
+    "next": "sample_012"
+  },
+  {
+    "token": "sample_012",
+    "timestamp": 1532402933000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_011",
+    "next": "sample_013"
+  },
+  {
+    "token": "sample_013",
+    "timestamp": 1532402933500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_012",
+    "next": "sample_014"
+  },
+  {
+    "token": "sample_014",
+    "timestamp": 1532402934000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_013",
+    "next": "sample_015"
+  },
+  {
+    "token": "sample_015",
+    "timestamp": 1532402934500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_014",
+    "next": "sample_016"
+  },
+  {
+    "token": "sample_016",
+    "timestamp": 1532402935000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_015",
+    "next": "sample_017"
+  },
+  {
+    "token": "sample_017",
+    "timestamp": 1532402935500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_016",
+    "next": "sample_018"
+  },
+  {
+    "token": "sample_018",
+    "timestamp": 1532402936000000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_017",
+    "next": "sample_019"
+  },
+  {
+    "token": "sample_019",
+    "timestamp": 1532402936500000,
+    "scene_token": "scene_001_urban_crossing",
+    "prev": "sample_018",
+    "next": ""
+  },
+  {
+    "token": "sample_020",
+    "timestamp": 1532402937000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "",
+    "next": "sample_021"
+  },
+  {
+    "token": "sample_021",
+    "timestamp": 1532402937500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_020",
+    "next": "sample_022"
+  },
+  {
+    "token": "sample_022",
+    "timestamp": 1532402938000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_021",
+    "next": "sample_023"
+  },
+  {
+    "token": "sample_023",
+    "timestamp": 1532402938500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_022",
+    "next": "sample_024"
+  },
+  {
+    "token": "sample_024",
+    "timestamp": 1532402939000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_023",
+    "next": "sample_025"
+  },
+  {
+    "token": "sample_025",
+    "timestamp": 1532402939500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_024",
+    "next": "sample_026"
+  },
+  {
+    "token": "sample_026",
+    "timestamp": 1532402940000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_025",
+    "next": "sample_027"
+  },
+  {
+    "token": "sample_027",
+    "timestamp": 1532402940500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_026",
+    "next": "sample_028"
+  },
+  {
+    "token": "sample_028",
+    "timestamp": 1532402941000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_027",
+    "next": "sample_029"
+  },
+  {
+    "token": "sample_029",
+    "timestamp": 1532402941500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_028",
+    "next": "sample_030"
+  },
+  {
+    "token": "sample_030",
+    "timestamp": 1532402942000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_029",
+    "next": "sample_031"
+  },
+  {
+    "token": "sample_031",
+    "timestamp": 1532402942500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_030",
+    "next": "sample_032"
+  },
+  {
+    "token": "sample_032",
+    "timestamp": 1532402943000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_031",
+    "next": "sample_033"
+  },
+  {
+    "token": "sample_033",
+    "timestamp": 1532402943500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_032",
+    "next": "sample_034"
+  },
+  {
+    "token": "sample_034",
+    "timestamp": 1532402944000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_033",
+    "next": "sample_035"
+  },
+  {
+    "token": "sample_035",
+    "timestamp": 1532402944500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_034",
+    "next": "sample_036"
+  },
+  {
+    "token": "sample_036",
+    "timestamp": 1532402945000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_035",
+    "next": "sample_037"
+  },
+  {
+    "token": "sample_037",
+    "timestamp": 1532402945500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_036",
+    "next": "sample_038"
+  },
+  {
+    "token": "sample_038",
+    "timestamp": 1532402946000000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_037",
+    "next": "sample_039"
+  },
+  {
+    "token": "sample_039",
+    "timestamp": 1532402946500000,
+    "scene_token": "scene_002_midblock_yield",
+    "prev": "sample_038",
+    "next": ""
+  }
+]

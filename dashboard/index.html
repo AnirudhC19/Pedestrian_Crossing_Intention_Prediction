@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedestrian Crossing Intention Prediction | Autonomous Driving System</title>
+  <link rel="stylesheet" href="styles.css?v=20261118_mobile_detection_overlay">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="brand-icon">🚶‍♂️</div>
+        <div>
+          <h1> Walk Wise 🚶‍♂️</h1>
+          <p>Feature Fusion & Spatio-Temporal Attention | IEEE T-IV Benchmark | Autonomous Vehicle Perception</p>
+        </div>
+      </div>
+      <div class="header-actions" style="display: flex; gap: 0.75rem; align-items: center;">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span id="systemStatus">Inference Server Active (TF 2.10)</span>
+        </div>
+        <button class="btn-secondary" id="exportBtn" style="padding: 0.4rem 0.85rem; font-size: 0.8rem;">📥 Export Report</button>
+      </div>
+    </header>
+
+    <!-- Preset Scenario Selector Bar -->
+    <div class="card col-12" style="margin-bottom: 1.25rem; padding: 0.85rem 1.25rem;">
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem;">
+        <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+          <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary);">🚦 QUICK PRESET TRAFFIC SCENARIOS:</span>
+          <span id="scenarioLiveBadge" style="font-size: 0.72rem; padding: 3px 9px; border-radius: 4px; background: rgba(56, 189, 248, 0.15); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 700; font-family: monospace;">STANDBY</span>
+        </div>
+        <div class="scenario-buttons">
+          <button class="btn-scenario active" data-scenario="auto" id="btnScenarioAuto" style="border-color: #38bdf8; font-weight: 700;" title="Start live camera perception and automatically highlight the detected traffic scenario">
+            🤖 Live Camera Auto
+          </button>
+          <button class="btn-scenario" data-scenario="curb_crossing" title="Distracted Pedestrian Stepping onto Road (8.5m, 1.6m/s, toward road)">⚠️ Distracted at Curb</button>
+          <button class="btn-scenario" data-scenario="attentive_waiting" title="Attentive Commuter Waiting at Curb (14m, 0.2m/s, stationary)">✅ Attentive Waiting</button>
+          <button class="btn-scenario" data-scenario="jogger_crossing" title="Fast Jogger Approaching Crosswalk (12m, 2.8m/s, toward road)">🏃 Fast Jogger</button>
+          <button class="btn-scenario" data-scenario="sidewalk_parallel" title="Pedestrian Walking Parallel on Sidewalk (18m, 1.3m/s, parallel)">🚶 Sidewalk Walker</button>
+          <button class="btn-scenario" data-scenario="sudden_jaywalker" title="Sudden Mid-Block Jaywalker (7.0m, 1.8m/s, toward road)">🚨 Mid-Block Jaywalker</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- Dedicated Provided Pedestrian Video Perception Block (Real-Time ADAS Mode) -->
+      <div class="card col-12" id="liveCameraCard" style="border: 1px solid #1e3a5f; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45); margin-bottom: 0.5rem;">
+        <div class="camera-header-row" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.85rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem;">
+          <div>
+            <h2 class="card-title" style="margin-bottom: 0.2rem; display: flex; align-items: center; gap: 0.5rem;">
+              <span>📹</span> Provided Pedestrian Video Perception & Real-Time Intention Engine
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 0.8rem; margin: 0;">
+              Real-time pedestrian detection (MobileNet-SSD), 3D metric distance estimation, trajectory rollout, and crossing intention prediction running directly on the provided traffic video.
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+            <span id="camFovBadge" style="font-size: 0.75rem; padding: 3px 9px; border-radius: 4px; background: rgba(168, 85, 247, 0.16); border: 1px solid #a855f7; color: #d8b4fe; font-weight: 700; font-family: monospace;">📹 PROVIDED VIDEO (422 FRAMES)</span>
+            <span style="font-size: 0.75rem; padding: 3px 9px; border-radius: 4px; background: rgba(56, 189, 248, 0.15); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 700; font-family: monospace;">⚡ 16 FPS INFERENCE</span>
+          </div>
+        </div>
+
+        <!-- Video Control Bar -->
+        <div class="camera-control-bar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.85rem; background: rgba(15, 23, 42, 0.6); padding: 0.65rem 1rem; border-radius: 8px; border: 1px solid var(--border-color);">
+          <div class="camera-control-actions" style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <button class="btn-primary" id="btnCameraToggle" type="button" style="width: auto; margin-top: 0; padding: 0.52rem 1.25rem; font-size: 0.9rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.45rem; background: linear-gradient(135deg, #0284c7, #2563eb); border: 1px solid #38bdf8; box-shadow: 0 0 15px rgba(56, 189, 248, 0.3); cursor: pointer;">
+              <span id="cameraBtnIcon">▶️</span>
+              <span id="cameraBtnLabel">Play Video & Run Analysis</span>
+            </button>
+            <button id="btnVideoReplay" type="button" class="btn-scenario" style="padding: 0.48rem 0.85rem; font-size: 0.82rem; background: rgba(56, 189, 248, 0.12); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 600;" title="Replay provided pedestrian video from start">
+              🔄 Replay Video
+            </button>
+            <button id="btnCameraFullscreen" type="button" class="btn-scenario" style="padding: 0.48rem 0.85rem; font-size: 0.82rem; background: rgba(56, 189, 248, 0.15); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 600;" title="Toggle Fullscreen Mode (or press F)">
+              ⛶ Fullscreen
+            </button>
+            <div style="display: inline-flex; align-items: center; gap: 0.45rem;">
+              <label for="videoSelectDropdown" style="font-size: 0.8rem; font-weight: 700; color: #94a3b8;">🎬 Clip:</label>
+              <select id="videoSelectDropdown" style="background: #0f172a; color: #38bdf8; border: 1px solid #0284c7; padding: 0.42rem 0.75rem; border-radius: 6px; font-size: 0.82rem; font-weight: 600; cursor: pointer;">
+                <option value="/pedestrian_video_2_landscape.mp4" selected>🎥 Video 2: Crossing Pedestrians (16:9 Landscape · 28.6s)</option>
+                <option value="/pedestrian_test_video.mp4">📹 Video 1: Approaching Pedestrians (Portrait · 14.1s)</option>
+                <option value="/pedestrian_video_2_raw.mp4">📱 Video 2 (Raw 1:1 Square · 28.6s)</option>
+              </select>
+            </div>
+            <span id="videoSourceBadge" style="font-size: 0.74rem; padding: 4px 10px; border-radius: 4px; background: rgba(30, 58, 95, 0.6); border: 1px solid #38bdf8; color: #7dd3fc; font-family: monospace;">
+              📹 Video 2: Crossing Pedestrians (16:9 Landscape · 28.6s)
+            </span>
+          </div>
+          <div id="cameraStatusPill" style="display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.4rem 0.9rem; border-radius: 9999px; font-size: 0.78rem; font-family: monospace; background: rgba(148, 163, 184, 0.12); border: 1px solid #475569; color: #94a3b8;">
+            <span id="cameraStatusDot" style="width: 8px; height: 8px; border-radius: 50%; background: #64748b;"></span>
+            <span id="cameraStatusText">Video ready — Click "Play Video & Run Analysis" to begin</span>
+          </div>
+        </div>
+
+        <!-- 10-Meter Driver Intimation Alert Banner -->
+        <div id="camera10mAlert" class="camera-10m-banner" style="display: none; margin-bottom: 0.85rem;">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <span style="font-size: 1.35rem; animation: pulse10m 0.7s infinite alternate;">⚠️</span>
+            <div>
+              <div style="font-weight: 800; font-size: 0.88rem; color: #ffffff;">DRIVER INTIMATION: PEDESTRIAN DETECTED WITHIN 10-METER RANGE (<span id="cameraAlertDist" style="color: #fef08a; font-weight: 900;">--</span>) — BE CAREFUL!</div>
+              <div style="font-size: 0.74rem; color: #fef08a; opacity: 0.95;">Proximity safety threshold breached. Vehicle ADAS visual safety warning active.</div>
+            </div>
+          </div>
+          <span style="background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.4); padding: 3px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.05em; color: #fef08a;">
+            10M HAZARD
+          </span>
+        </div>
+
+        <!-- Pedestrian Detection & Kinematic Estimation Feature Toolbar -->
+        <div class="detection-estimation-toolbar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.85rem; background: rgba(15, 23, 42, 0.75); border: 1px solid #1e3a5f; padding: 0.45rem 0.85rem; border-radius: 8px;">
+          <div style="display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;">
+            <span style="font-size: 0.74rem; font-weight: 700; color: #94a3b8; font-family: monospace;">PERCEPTION HUD:</span>
+            <button type="button" class="btn-feature-toggle active" id="btnToggleDetection" title="Toggle Pedestrian Detection Bounding Boxes and Confidence Badges">
+              🎯 Pedestrian Detection
+            </button>
+            <button type="button" class="btn-feature-toggle active" id="btnToggleDistance" title="Toggle 3D Monocular Distance Estimation Tags (Meters + Lateral X)">
+              📐 Distance Estimation
+            </button>
+            <button type="button" class="btn-feature-toggle active" id="btnToggleSpeed" title="Toggle Speed & Dynamic Velocity Vector Arrows">
+              ⚡ Speed & Velocity
+            </button>
+            <button type="button" class="btn-feature-toggle active" id="btnToggleTrajectory" title="Toggle 3-Second Future Trajectory Rollout Splines & CIP">
+              🔮 Trajectory Rollout
+            </button>
+            <button type="button" class="btn-feature-toggle" id="btnToggleLanes" style="display: none;" title="Toggle Road Lanes">
+              🛣️ Roadway Lanes
+            </button>
+          </div>
+        </div>
+
+        <!-- Side-by-Side Split: Live Wide-Angle Camera (Left) + Intention Classification & Analysis (Right) -->
+        <div class="camera-analysis-split">
+          <!-- Camera Viewport Container (Uncropped Wide-Angle 2-Way Road Coverage) -->
+          <div id="cameraViewportContainer" class="camera-viewport" style="position: relative; width: 100%; min-height: 360px; max-height: 540px; background: #030712; border-radius: 8px; overflow: hidden; border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center;">
+            <!-- Standby Placeholder -->
+            <div id="cameraPlaceholder" style="text-align: center; padding: 2.5rem 1.5rem; max-width: 580px;">
+              <div style="font-size: 3rem; margin-bottom: 0.75rem; opacity: 0.85;">📹</div>
+              <div style="font-size: 1.05rem; font-weight: 700; color: #38bdf8; font-family: monospace; margin-bottom: 0.5rem; letter-spacing: 0.04em;">
+                [ PROVIDED PEDESTRIAN TRAFFIC VIDEO LOADED · 422 FRAMES / 30 FPS ]
+              </div>
+              <p style="color: var(--text-secondary); font-size: 0.82rem; line-height: 1.6; margin-bottom: 1.25rem;">
+                Click <strong>"Play Video & Run Analysis"</strong> to stream the provided pedestrian traffic video with real-time <strong>Detection Bounding Boxes, Distance Estimation, Trajectory Projection, and Intention Classification</strong>.
+              </p>
+              <div style="display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.25rem;">
+                <span style="font-size: 0.72rem; padding: 3px 8px; border-radius: 4px; background: rgba(168, 85, 247, 0.14); border: 1px solid rgba(168, 85, 247, 0.4); color: #d8b4fe; font-family: monospace;">Video: WhatsApp Traffic Clip</span>
+                <span style="font-size: 0.72rem; padding: 3px 8px; border-radius: 4px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: #7dd3fc; font-family: monospace;">Cadence Target: 16 FPS</span>
+                <span style="font-size: 0.72rem; padding: 3px 8px; border-radius: 4px; background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); color: #6ee7b7; font-family: monospace;">MobileNet-SSD + 3D Distance Net</span>
+              </div>
+              <button class="btn-primary" id="btnPlaceholderPlay" type="button" style="padding: 0.55rem 1.4rem; font-size: 0.95rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, #0284c7, #2563eb); border: 1px solid #38bdf8; cursor: pointer; box-shadow: 0 0 15px rgba(56, 189, 248, 0.35); margin: 0 auto;">
+                <span>▶️</span> Play Video & Run Analysis
+              </button>
+            </div>
+
+            <!-- Video & Canvas Elements for Capture -->
+            <video id="liveCameraSource" src="/pedestrian_video_2_landscape.mp4" loop playsinline muted preload="auto" style="display: none; width: 100%; height: auto; max-height: 540px; object-fit: contain; border-radius: 8px;"></video>
+            <canvas id="liveCameraCapture" style="display: none;"></canvas>
+            <canvas id="liveCameraOverlay" aria-hidden="true" style="display: none;"></canvas>
+
+            <!-- Processed Frame Image with HUD (object-fit: contain preserves 100% of wide-angle view with zero crop) -->
+            <img id="liveCameraFeed" alt="Live Wide-Angle 2-Way Road Camera Stream with Estimated 10m Pedestrian Range Filter" style="display: none; width: 100%; height: auto; max-height: 540px; object-fit: contain; border-radius: 8px;">
+          </div>
+
+          <!-- Live Side-by-Side Intention Classification & Risk Analysis Panel -->
+          <aside id="cameraAnalysisPanel" aria-label="Live Intention Classification and Analysis">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 0.45rem;">
+              <div style="font-size: 0.82rem; font-weight: 700; color: #f8fafc; letter-spacing: 0.02em;">🧠 Intention Classification</div>
+              <span id="camAnalysisBadge" style="font-size: 0.66rem; padding: 2px 7px; border-radius: 4px; background: rgba(148, 163, 184, 0.15); border: 1px solid #64748b; color: #cbd5e1; font-weight: 700; font-family: monospace;">STANDBY</span>
+            </div>
+
+            <!-- Active Perceived Scenario Indicator Pill -->
+            <div id="camScenarioPill" style="display: flex; align-items: center; justify-content: space-between; background: rgba(2, 6, 23, 0.65); border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.32rem 0.65rem; border-radius: 6px; font-size: 0.72rem; font-family: monospace; color: #7dd3fc; margin-top: 0.45rem;">
+              <span style="font-weight: 700;">TRAFFIC SCENARIO:</span>
+              <span id="camScenarioText" style="color: #f8fafc; font-weight: 700;">🤖 Live Auto (Perceiving...)</span>
+            </div>
+
+            <!-- Live Crossing Probability Gauge + Verdict -->
+            <div style="display: flex; align-items: center; gap: 0.75rem; background: rgba(15, 23, 42, 0.65); border: 1px solid var(--border-color); border-radius: 8px; padding: 0.6rem;">
+              <div class="cam-gauge-mini">
+                <div class="gauge-circle" id="camGaugeCircle">
+                  <div class="gauge-inner">
+                    <div class="gauge-score" id="camGaugeScore">--</div>
+                    <div class="gauge-label">CROSSING PROB</div>
+                  </div>
+                </div>
+              </div>
+              <div style="flex: 1; min-width: 0; text-align: left;">
+                <div style="font-size: 0.65rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em;">Live Classification</div>
+                <div class="verdict-tag verdict-not-crossing" id="camVerdictTag" style="font-size: 0.74rem; padding: 0.25rem 0.55rem; margin-top: 0.25rem;">📷 STANDBY</div>
+                <div id="camAdvisoryText" style="margin-top: 0.35rem; font-size: 0.73rem; line-height: 1.35; color: #94a3b8;">
+                  Start camera to classify pedestrian crossing intention in real time.
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Risk & Motion Breakdown Bars -->
+            <div class="analysis-metric-group">
+              <div style="font-size: 0.68rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.04em;">Real-Time Risk Breakdown</div>
+              <div class="analysis-bar-row">
+                <span style="width: 78px; color: #cbd5e1;">Crossing %</span>
+                <div class="analysis-bar-track"><div id="camBarProb" class="analysis-bar-fill" style="width: 0%; background: #38bdf8;"></div></div>
+                <span id="camValProb" style="width: 44px; text-align: right; color: #f8fafc;">0%</span>
+              </div>
+              <div class="analysis-bar-row">
+                <span style="width: 78px; color: #cbd5e1;">Proximity</span>
+                <div class="analysis-bar-track"><div id="camBarProx" class="analysis-bar-fill" style="width: 0%; background: #10b981;"></div></div>
+                <span id="camValProx" style="width: 44px; text-align: right; color: #fde047;">-- m</span>
+              </div>
+              <div class="analysis-bar-row">
+                <span style="width: 78px; color: #cbd5e1;">Motion</span>
+                <div class="analysis-bar-track"><div id="camBarMotion" class="analysis-bar-fill" style="width: 0%; background: #a855f7;"></div></div>
+                <span id="camValMotion" style="width: 44px; text-align: right; color: #d8b4fe;">0/0</span>
+              </div>
+              <div id="camCalibSummary" style="font-size: 0.68rem; color: #94a3b8; font-family: monospace; margin-top: 0.15rem; border-top: 1px solid rgba(51,65,85,0.6); padding-top: 0.35rem;">
+                Calibration: Lens 70° · Scale 1.00x · 120° 2-Way (7.5m)
+              </div>
+            </div>
+
+            <!-- Per-Pedestrian 2-Way Road Track Analyzer -->
+            <div style="display: flex; flex-direction: column; gap: 0.35rem; flex: 1 1 auto; min-height: 0;">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-size: 0.68rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.04em;">Detected Pedestrians (2-Way Road)</span>
+                <span id="camTrackCountBadge" style="font-size: 0.68rem; font-family: monospace; color: #38bdf8;">0 Active</span>
+              </div>
+              <div id="camTrackAnalysisList" class="track-analysis-list">
+                <div style="color: #64748b; font-size: 0.74rem; padding: 0.6rem; text-align: center; border: 1px dashed #334155; border-radius: 6px;">
+                  Waiting for live camera detections...
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Real-Time Telemetry Diagnostic Strip -->
+        <div class="camera-telemetry-strip" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 0.75rem; margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-family: monospace; font-size: 0.78rem;">
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">WIDE-ANGLE COVERAGE</div>
+            <div style="color: #d8b4fe; font-weight: 700;" id="camStatFov">120° · 2-Way (7.5m)</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">CADENCE TARGET</div>
+            <div style="color: #38bdf8; font-weight: 700;" id="camStatCadence">16 FPS (62.5ms)</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">LIVE FPS METER</div>
+            <div style="color: #34d399; font-weight: 700;" id="camStatFps">0.0 FPS</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">INFERENCE LATENCY</div>
+            <div style="color: #f8fafc; font-weight: 700;" id="camStatLatency">-- ms</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">PEDESTRIANS DETECTED</div>
+            <div style="color: #f8fafc; font-weight: 700;" id="camStatCount">0 Active</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">CLOSEST DISTANCE</div>
+            <div style="color: #fde047; font-weight: 700;" id="camStatDist">-- m</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">10M RANGE STATUS</div>
+            <div id="camStatEnvelope" style="color: #34d399; font-weight: 700;">CLEAR (>10m)</div>
+          </div>
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid var(--border-color);">
+            <div style="color: var(--text-secondary); font-size: 0.7rem;">CROSSING INTENTION</div>
+            <div id="camStatIntention" style="color: #94a3b8; font-weight: 700;">--</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dedicated Pedestrian Detection & Kinematic Estimation Suite Card -->
+      <div class="card col-12" id="detectionEstimationSuiteCard" style="border: 1px solid #1e3a5f; margin-bottom: 1.25rem; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem; margin-bottom: 1rem;">
+          <div>
+            <h2 class="card-title" style="margin-bottom: 0.2rem; display: flex; align-items: center; gap: 0.5rem;">
+              <span>🎯</span> Pedestrian Detection & <span>📐</span> Pedestrian Estimation Engine
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 0.8rem; margin: 0;">
+              High-speed multi-person detection (MobileNet-SSD) coupled with calibrated 3D kinematic estimation (Distance, Speed, Trajectory, TTC, Gaze & Safety Envelope).
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <span class="status-badge" style="background: rgba(56, 189, 248, 0.15); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 700; font-family: monospace; font-size: 0.75rem;">
+              <span class="status-dot"></span> LIVE MOT ESTIMATOR (16 FPS)
+            </span>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.25rem;">
+          <!-- Left Column: Pedestrian Detection Engine -->
+          <div style="background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+              <strong style="font-size: 0.88rem; color: #38bdf8;">🎯 Pedestrian Detection Module</strong>
+              <span id="detEngineBadge" style="font-size: 0.68rem; padding: 2px 7px; border-radius: 4px; background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid #38bdf8; font-family: monospace;">MobileNet-SSD + 2-Tile Scan</span>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 0.85rem;">
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.55rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.68rem; color: #94a3b8;">ACTIVE TARGETS DETECTED</div>
+                <div id="detCountVal" style="font-size: 1.1rem; font-weight: 800; color: #f8fafc; font-family: monospace;">0 Target(s)</div>
+              </div>
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.55rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.68rem; color: #94a3b8;">DETECTOR CONFIDENCE</div>
+                <div id="detAvgConfVal" style="font-size: 1.1rem; font-weight: 800; color: #34d399; font-family: monospace;">--%</div>
+              </div>
+            </div>
+
+            <div style="font-size: 0.73rem; color: #94a3b8; line-height: 1.5; margin-bottom: 0.85rem;">
+              <strong>Scanner Status:</strong> Full 2-Way Road dual-lane scanning with relaxed NMS (0.55) to detect simultaneous side-by-side pedestrians across ego and oncoming traffic lanes.
+            </div>
+
+            <div style="border-top: 1px solid #334155; padding-top: 0.65rem;">
+              <div style="font-size: 0.72rem; font-weight: 700; color: #cbd5e1; margin-bottom: 0.4rem; text-transform: uppercase;">Detection Bounding Box Telemetry</div>
+              <div id="detBboxTableContainer" style="max-height: 150px; overflow-y: auto; font-family: monospace; font-size: 0.72rem;">
+                <div style="color: #64748b; text-align: center; padding: 0.75rem;">Waiting for pedestrian detections...</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Pedestrian Estimation Engine -->
+          <div style="background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border-color); border-radius: 8px; padding: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+              <strong style="font-size: 0.88rem; color: #fde047;">📐 Pedestrian Kinematic Estimation Engine</strong>
+              <span id="estMethodBadge" style="font-size: 0.68rem; padding: 2px 7px; border-radius: 4px; background: rgba(234, 179, 8, 0.15); color: #fde047; border: 1px solid #eab308; font-family: monospace;">Calibrated 3D Pinhole</span>
+            </div>
+
+            <!-- 6 Real-time estimation parameter cards -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.55rem; margin-bottom: 0.85rem;">
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.5rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.66rem; color: #94a3b8;">DISTANCE (Z)</div>
+                <div id="estDistVal" style="font-size: 1rem; font-weight: 800; color: #fde047; font-family: monospace;">-- m</div>
+              </div>
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.5rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.66rem; color: #94a3b8;">LATERAL OFFSET (X)</div>
+                <div id="estLatVal" style="font-size: 1rem; font-weight: 800; color: #7dd3fc; font-family: monospace;">-- m</div>
+              </div>
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.5rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.66rem; color: #94a3b8;">SPEED & VELOCITY</div>
+                <div id="estSpeedVal" style="font-size: 1rem; font-weight: 800; color: #38bdf8; font-family: monospace;">-- m/s</div>
+              </div>
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.5rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.66rem; color: #94a3b8;">HEADING ANGLE</div>
+                <div id="estHeadingVal" style="font-size: 1rem; font-weight: 800; color: #d8b4fe; font-family: monospace;">--°</div>
+              </div>
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.5rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.66rem; color: #94a3b8;">TIME-TO-COLLISION</div>
+                <div id="estTtcVal" style="font-size: 1rem; font-weight: 800; color: #f87171; font-family: monospace;">-- s</div>
+              </div>
+              <div style="background: rgba(2, 6, 23, 0.6); padding: 0.5rem; border-radius: 6px; border: 1px solid #334155;">
+                <div style="font-size: 0.66rem; color: #94a3b8;">LANE & ADAS ZONE</div>
+                <div id="estZoneVal" style="font-size: 0.85rem; font-weight: 800; color: #34d399; font-family: monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">--</div>
+              </div>
+            </div>
+
+            <!-- Estimation Details Strip -->
+            <div style="background: rgba(2, 6, 23, 0.5); border: 1px solid #334155; border-radius: 6px; padding: 0.55rem 0.75rem; font-size: 0.74rem; font-family: monospace; color: #cbd5e1; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem;">
+              <span><strong>Attention / Gaze:</strong> <span id="estGazeVal" style="color: #fde047;">--</span></span>
+              <span><strong>Clearance Time:</strong> <span id="estTteVal" style="color: #7dd3fc;">--</span></span>
+              <span><strong>Scenario:</strong> <span id="estScenarioVal" style="color: #38bdf8;">--</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left Column: Controls & Ablation -->
+      <div class="card col-12">
+        <h2 class="card-title">🎛️ Kinematic & Modality Controls</h2>
+        
+        <div class="form-group">
+          <label>Model Architecture</label>
+          <select id="modelSelect">
+            <option value="MASK_PCPA_4_2D" selected>MASK_PCPA_4_2D (Proposed SOTA)</option>
+            <option value="MASK_PCPA_2D">MASK_PCPA_2D (Late Fusion)</option>
+            <option value="PCPA_2D">PCPA_2D (2D CNN + RNN)</option>
+            <option value="PCPA">PCPA (Original 3D CNN)</option>
+            <option value="SFRNN">SFRNN (SF-GRU Baseline)</option>
+            <option value="SingleRNN">SingleRNN (Single-Stream Baseline)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Live Feature Ablation Study (Toggle Modalities)</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item"><input type="checkbox" id="mBbox" checked> Bounding Box</label>
+            <label class="checkbox-item"><input type="checkbox" id="mPose" checked> OpenPose Keypoints</label>
+            <label class="checkbox-item"><input type="checkbox" id="mContext" checked> Visual Context (CNN)</label>
+            <label class="checkbox-item"><input type="checkbox" id="mMask" checked> Semantic Mask</label>
+            <label class="checkbox-item"><input type="checkbox" id="mSpeed" checked> Ego Vehicle Speed</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Pedestrian Distance to Vehicle: <span class="slider-val" id="distVal">15.0 m</span></label>
+          <input type="range" id="distRange" min="4" max="35" value="15.0" step="0.5">
+        </div>
+
+        <div class="form-group">
+          <label>Pedestrian Walking Velocity: <span class="slider-val" id="speedVal">1.6 m/s</span></label>
+          <input type="range" id="speedRange" min="0.1" max="3.5" value="1.6" step="0.1">
+        </div>
+
+        <div class="form-group">
+          <label>Heading Direction</label>
+          <select id="headingSelect">
+            <option value="toward_road" selected>Toward Roadway (Perpendicular)</option>
+            <option value="parallel">Parallel to Road (Along Sidewalk)</option>
+            <option value="stationary">Stationary / Standing</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Pedestrian Gaze Orientation</label>
+          <select id="gazeSelect">
+            <option value="not_looking" selected>Looking Away / Phone (Distracted)</option>
+            <option value="looking">Looking at Traffic / Eye Contact</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Ego-Vehicle Velocity: <span class="slider-val" id="egoSpeedVal">38 km/h</span></label>
+          <input type="range" id="egoSpeedRange" min="10" max="60" value="38" step="1">
+        </div>
+
+        <button class="btn-primary" id="runPredictBtn">🚀 Predict Crossing Intention</button>
+      </div>
+
+      <!-- Benchmark Evaluation Table -->
+      <div class="card col-12">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+          <h2 class="card-title" style="margin-bottom: 0;">🏆 Benchmark Evaluation Results (Published Paper Benchmarks)</h2>
+          <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+            <button class="btn-dataset active" id="btnJaad">JAAD Dataset</button>
+            <button class="btn-dataset" id="btnPie">PIE Dataset</button>
+            <button class="btn-dataset" id="btnNuscenes">nuScenes (360° & BEV)</button>
+            <button class="btn-dataset" id="btnCityscapes">Cityscapes (Semantic Masks)</button>
+          </div>
+        </div>
+        <div id="datasetMetaBanner" style="margin-bottom: 0.75rem; padding: 0.55rem 0.85rem; background: rgba(14, 165, 233, 0.08); border-left: 3px solid #0284c7; border-radius: 4px; font-size: 0.82rem; color: #cbd5e1;">
+          <span id="datasetMetaText"><strong>JAAD:</strong> Monocular forward dashcam video focusing on driver-pedestrian behavioral interactions at roadway crossing points (walking, looking, nodding, crossing intent).</span>
+        </div>
+        <div class="benchmark-table-scroll">
+        <table class="benchmark-table">
+          <thead>
+            <tr>
+              <th>Model Architecture</th>
+              <th>Method Type</th>
+              <th>Input Features</th>
+              <th>Accuracy</th>
+              <th>AUC</th>
+              <th>F1 Score</th>
+              <th>Precision</th>
+              <th>Recall</th>
+            </tr>
+          </thead>
+          <tbody id="benchmarkBody">
+            <!-- Dynamically populated from /api/benchmark -->
+          </tbody>
+        </table>
+        </div>
+      </div>
+
+      <!-- Quick Commands -->
+      <div class="card col-12">
+        <h2 class="card-title">💻 Command-Line Interface Quick Reference</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem;">
+          <div>
+            <strong>1. CLI Single-Scenario Inference:</strong><br>
+            <code>.\.venv\Scripts\python.exe infer.py --scenario curb_crossing</code>
+          </div>
+          <div>
+            <strong>2. Custom Param Inference:</strong><br>
+            <code>.\.venv\Scripts\python.exe infer.py --dist 10 --speed 1.5 --gaze not_looking</code>
+          </div>
+          <div>
+            <strong>3. Self-Verification Smoke Test:</strong><br>
+            <code>.\.venv\Scripts\python.exe verify_build.py</code>
+          </div>
+          <div>
+            <strong>4. Train SOTA Model (JAAD):</strong><br>
+            <code>.\.venv\Scripts\python.exe train_test.py -c config_files/ours/MASK_PCPA_jaad_2d.yaml</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261118_fast_multiperson_mot"></script>
+</body>
+</html>

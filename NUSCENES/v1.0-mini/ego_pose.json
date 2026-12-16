@@ -1,0 +1,682 @@
+[
+  {
+    "token": "ego_000",
+    "timestamp": 1532402927000000,
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 11.5,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_001",
+    "timestamp": 1532402927500000,
+    "translation": [
+      0.0,
+      5.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 11.05,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_002",
+    "timestamp": 1532402928000000,
+    "translation": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 10.6,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_003",
+    "timestamp": 1532402928500000,
+    "translation": [
+      0.0,
+      15.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 10.15,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_004",
+    "timestamp": 1532402929000000,
+    "translation": [
+      0.0,
+      20.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.7,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_005",
+    "timestamp": 1532402929500000,
+    "translation": [
+      0.0,
+      25.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.25,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_006",
+    "timestamp": 1532402930000000,
+    "translation": [
+      0.0,
+      30.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 8.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_007",
+    "timestamp": 1532402930500000,
+    "translation": [
+      0.0,
+      35.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 8.35,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_008",
+    "timestamp": 1532402931000000,
+    "translation": [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 7.9,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_009",
+    "timestamp": 1532402931500000,
+    "translation": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 7.45,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_010",
+    "timestamp": 1532402932000000,
+    "translation": [
+      0.0,
+      50.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 7.0,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_011",
+    "timestamp": 1532402932500000,
+    "translation": [
+      0.0,
+      55.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 6.55,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_012",
+    "timestamp": 1532402933000000,
+    "translation": [
+      0.0,
+      60.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 6.1,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_013",
+    "timestamp": 1532402933500000,
+    "translation": [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 5.65,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_014",
+    "timestamp": 1532402934000000,
+    "translation": [
+      0.0,
+      70.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 5.2,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_015",
+    "timestamp": 1532402934500000,
+    "translation": [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 4.75,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_016",
+    "timestamp": 1532402935000000,
+    "translation": [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 4.3,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_017",
+    "timestamp": 1532402935500000,
+    "translation": [
+      0.0,
+      85.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 3.85,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_018",
+    "timestamp": 1532402936000000,
+    "translation": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 3.4,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_019",
+    "timestamp": 1532402936500000,
+    "translation": [
+      0.0,
+      95.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 2.95,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_020",
+    "timestamp": 1532402937000000,
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_021",
+    "timestamp": 1532402937500000,
+    "translation": [
+      0.0,
+      5.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_022",
+    "timestamp": 1532402938000000,
+    "translation": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_023",
+    "timestamp": 1532402938500000,
+    "translation": [
+      0.0,
+      15.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_024",
+    "timestamp": 1532402939000000,
+    "translation": [
+      0.0,
+      20.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_025",
+    "timestamp": 1532402939500000,
+    "translation": [
+      0.0,
+      25.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_026",
+    "timestamp": 1532402940000000,
+    "translation": [
+      0.0,
+      30.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_027",
+    "timestamp": 1532402940500000,
+    "translation": [
+      0.0,
+      35.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_028",
+    "timestamp": 1532402941000000,
+    "translation": [
+      0.0,
+      40.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_029",
+    "timestamp": 1532402941500000,
+    "translation": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_030",
+    "timestamp": 1532402942000000,
+    "translation": [
+      0.0,
+      50.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_031",
+    "timestamp": 1532402942500000,
+    "translation": [
+      0.0,
+      55.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_032",
+    "timestamp": 1532402943000000,
+    "translation": [
+      0.0,
+      60.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_033",
+    "timestamp": 1532402943500000,
+    "translation": [
+      0.0,
+      65.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_034",
+    "timestamp": 1532402944000000,
+    "translation": [
+      0.0,
+      70.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_035",
+    "timestamp": 1532402944500000,
+    "translation": [
+      0.0,
+      75.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_036",
+    "timestamp": 1532402945000000,
+    "translation": [
+      0.0,
+      80.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_037",
+    "timestamp": 1532402945500000,
+    "translation": [
+      0.0,
+      85.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_038",
+    "timestamp": 1532402946000000,
+    "translation": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  },
+  {
+    "token": "ego_039",
+    "timestamp": 1532402946500000,
+    "translation": [
+      0.0,
+      95.0,
+      0.0
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "speed_mps": 9.8,
+    "heading_deg": 12.0
+  }
+]

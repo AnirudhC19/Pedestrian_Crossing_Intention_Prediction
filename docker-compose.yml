@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  pedestrian-prediction:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pedestrian_prediction_service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - HOST=0.0.0.0
+      - PYTHONUNBUFFERED=1
+      - SSL_ENABLED=0
+    volumes:
+      - ./models:/app/models:ro
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # Optional HTTPS Secure Profile (run via: docker compose --profile https up -d)
+  pedestrian-prediction-https:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pedestrian_prediction_https_service
+    restart: unless-stopped
+    profiles: ["https"]
+    ports:
+      - "8443:8443"
+    environment:
+      - PORT=8443
+      - HOST=0.0.0.0
+      - PYTHONUNBUFFERED=1
+      - SSL_ENABLED=1
+    volumes:
+      - ./cert.pem:/app/cert.pem:ro
+      - ./key.pem:/app/key.pem:ro
+      - ./models:/app/models:ro
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-k", "-f", "https://127.0.0.1:8443/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

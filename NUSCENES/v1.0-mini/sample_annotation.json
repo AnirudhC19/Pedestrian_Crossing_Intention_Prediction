@@ -1,0 +1,962 @@
+[
+  {
+    "token": "ann_ped_000",
+    "sample_token": "sample_000",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -3.5,
+      16.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_001",
+    "sample_token": "sample_001",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -3.15,
+      15.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_002",
+    "sample_token": "sample_002",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -2.8,
+      15.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_003",
+    "sample_token": "sample_003",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -2.45,
+      14.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_004",
+    "sample_token": "sample_004",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -2.1,
+      14.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_005",
+    "sample_token": "sample_005",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -1.75,
+      14.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_006",
+    "sample_token": "sample_006",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -1.4,
+      13.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_007",
+    "sample_token": "sample_007",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -1.05,
+      13.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_008",
+    "sample_token": "sample_008",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -0.7,
+      12.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_009",
+    "sample_token": "sample_009",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      -0.35,
+      12.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_010",
+    "sample_token": "sample_010",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      0.0,
+      12.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_011",
+    "sample_token": "sample_011",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      0.35,
+      11.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_012",
+    "sample_token": "sample_012",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      0.7,
+      11.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_013",
+    "sample_token": "sample_013",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      1.05,
+      10.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_014",
+    "sample_token": "sample_014",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      1.4,
+      10.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_015",
+    "sample_token": "sample_015",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      1.75,
+      10.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_016",
+    "sample_token": "sample_016",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      2.1,
+      9.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_017",
+    "sample_token": "sample_017",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      2.45,
+      9.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_018",
+    "sample_token": "sample_018",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      2.8,
+      8.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_019",
+    "sample_token": "sample_019",
+    "instance_token": "ped_instance_001",
+    "translation": [
+      3.15,
+      8.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.crossing",
+    "speed": 1.4,
+    "crossing": true
+  },
+  {
+    "token": "ann_ped_020",
+    "sample_token": "sample_020",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      16.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_021",
+    "sample_token": "sample_021",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      15.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_022",
+    "sample_token": "sample_022",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      15.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_023",
+    "sample_token": "sample_023",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      14.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_024",
+    "sample_token": "sample_024",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      14.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_025",
+    "sample_token": "sample_025",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      14.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_026",
+    "sample_token": "sample_026",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      13.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_027",
+    "sample_token": "sample_027",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      13.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_028",
+    "sample_token": "sample_028",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      12.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_029",
+    "sample_token": "sample_029",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      12.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_030",
+    "sample_token": "sample_030",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      12.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_031",
+    "sample_token": "sample_031",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      11.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_032",
+    "sample_token": "sample_032",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      11.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_033",
+    "sample_token": "sample_033",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      10.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_034",
+    "sample_token": "sample_034",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      10.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_035",
+    "sample_token": "sample_035",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      10.0,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_036",
+    "sample_token": "sample_036",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      9.6,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_037",
+    "sample_token": "sample_037",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      9.2,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_038",
+    "sample_token": "sample_038",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      8.8,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  },
+  {
+    "token": "ann_ped_039",
+    "sample_token": "sample_039",
+    "instance_token": "ped_instance_002",
+    "translation": [
+      4.2,
+      8.4,
+      -0.2
+    ],
+    "size": [
+      0.65,
+      0.75,
+      1.75
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "category_name": "human.pedestrian.adult",
+    "speed": 0.0,
+    "crossing": false
+  }
+]

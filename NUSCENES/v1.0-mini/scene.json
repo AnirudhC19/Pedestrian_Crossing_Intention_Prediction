@@ -1,0 +1,20 @@
+[
+  {
+    "token": "scene_001_urban_crossing",
+    "name": "scene-0001",
+    "description": "Urban 4-way intersection in downtown Boston, pedestrian crossing street from left curb",
+    "log_token": "log_001",
+    "nbr_samples": 20,
+    "first_sample_token": "sample_000",
+    "last_sample_token": "sample_019"
+  },
+  {
+    "token": "scene_002_midblock_yield",
+    "name": "scene-0002",
+    "description": "Suburban roadway, vehicle approaching crosswalk, pedestrian waiting at curb",
+    "log_token": "log_002",
+    "nbr_samples": 20,
+    "first_sample_token": "sample_020",
+    "last_sample_token": "sample_039"
+  }
+]
